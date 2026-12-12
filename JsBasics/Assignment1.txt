@@ -1,0 +1,116 @@
+1. Identify the datatype
+Create variables for the following values and identify their datatype:
+- 25
+- "JavaScript"
+- true
+- undefined
+- null
+- 123.45
+- 12345678901234567890n
+- Symbol("id")
+Task: Print both the value and its datatype.
+
+
+let numberValue = 25;
+let stringValue = "JavaScript";
+let booleanValue = true;
+let undefinedValue = undefined;
+let nullValue = null;
+let decimalValue = 123.45;
+let bigIntValue = 12345678901234567890n;
+let symbolValue = Symbol("id");
+
+console.log("Number Value:", numberValue);
+console.log("String Value:", stringValue);
+console.log("Boolean Value:", booleanValue);
+console.log("Undefined Value:", undefinedValue);
+console.log("Null Value:", nullValue);
+console.log("Decimal Value:", decimalValue);
+console.log("BigInt Value:", bigIntValue);
+console.log("Symbol Value:", symbolValue);
+console.log("Type of Number Value:", typeof numberValue);
+console.log("Type of String Value:", typeof stringValue);
+console.log("Type of Boolean Value:", typeof booleanValue);
+console.log("Type of Undefined Value:", typeof undefinedValue);
+console.log("Type of Null Value:", typeof nullValue);
+console.log("Type of Decimal Value:", typeof decimalValue);
+console.log("Type of BigInt Value:", typeof bigIntValue);
+console.log("Type of Symbol Value:", typeof symbolValue);
+
+
+2. Create Variables of Different Datatypes
+Create one variable for each of the following datatypes:
+- String
+- Number
+- Boolean
+- Undefined
+- Null
+- BigInt
+- Symbol
+- Object
+Print all variables
+
+
+let String = "hello";
+let Number = 25;
+let Boolean = true;
+let Undefined = undefined;
+let Null = null;
+let BigInt = 12345678901234567890n;
+let mySymbol = Symbol("id");
+let Object = {id: 1, name: "John"};
+
+console.log("String:", String);
+console.log("Number:", Number);
+console.log("Boolean:", Boolean);
+console.log("Undefined:", Undefined);
+console.log("Null:", Null);
+console.log("BigInt:", BigInt);
+console.log("Symbol:", mySymbol);
+console.log("Object:", Object);
+
+3. Predict the Output
+Without running the code, predict the output:
+console.log(typeof 100);    Number
+console.log(typeof "100");   String
+console.log(typeof true);    Boolean
+console.log(typeof undefined); undefined
+console.log(typeof null);    Object 
+console.log(typeof 100n);    BigInt
+
+Then execute the program and compare your answers.
+
+4. Student Information
+Create variables to store:
+- Student name
+- Student age
+- Student percentage
+- Whether the student has completed the course
+- Student's grade
+Use appropriate JavaScript datatypes.
+
+
+let studentName = "Chinnarao";
+let studentAge = 42;
+let studentPercentage = 78;
+let hasCompletedCourse = false;
+let studentGrade = "A-";
+
+
+5.Create two variables:
+let userName;
+let userEmail = null;
+Print both values and their datatypes.
+
+console.log(userName, typeof userName);
+console.log(userEmail, typeof userEmail);
+
+Then answer:
+1. What is the difference between undefined and null?
+
+undefined means a variable has been declared but not yet assigned a value, 
+whereas null is an assignment value used to represent the intentional absence of any value
+
+2. What does typeof userName return?  Undefined
+3. What does typeof userEmail return?   Object
+4. Why is typeof null considered unusual in JavaScript?  Historical error which didnt updated as paert ES6
