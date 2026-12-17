@@ -294,3 +294,89 @@ with the specified prototype object and properties.
 
 
 
+//Variables : is name of storage location where we can store data, 
+// variable is used to allocate memory for storing data
+
+// what is difference b/n  var and Let and const
+// var is function scoped, let and const are block scoped
+// var can be re-declared and updated, let can be updated but not re-declared, const cannot be updated or re-declared
+// var is hoisted to the top of its scope and initialized with undefined, let and const are hoisted to the top of their scope but not initialized
+
+//Hoisting is a behavior in JavaScript where variable and
+//  function declarations are moved to the top of their containing scope during the compilation phase. 
+// This means that you can use variables and functions before they are declared in the code. However, 
+// it's important to note that only the declarations are hoisted, not the initializations.
+
+//var (older/not recomended,) let muatble const immutable
+
+//var    -scope : Gloal + functional  -redeclration and reassigment alloed - hoisting allowed
+//Let  - scope : Globale + block      - redeclaration not allowed - hoisting not allowed 
+// but let variable is hoisted to the top of its block scope but not initialized, 
+// so it will throw a ReferenceError if accessed before declaration
+//const - scope : Globale + block      - redeclaration not allowed - hoisting not allowed
+
+let id1 = 101;
+const fname= "jay";
+
+/*   -----Scope-----
+1. Global : varibale declare inside js file and outside any block, 
+function is called global scope variable which we can access everywhere in file
+ - var , Let and const
+
+
+ 2. Funactional/Local
+ Varibale declared inside any function then we canaccess it within function
+ -var
+
+ 3. Block scope
+ any thing which is enclosed within {} are called block scope
+ varibale declared insdie block can access within box
+ -let and const
+*/
+
+console.log("_  redclaration & reinitianlzation")
+
+//var is allowed redeclaron and reintialization
+var id= 101;
+var id = 201;
+console.log(id);//201
+var id="jay"
+console.log(id)//jay
+
+//reassignment
+id=302;
+console.log(id);//301
+
+id = "phone"
+console.log(id); // phone
+
+//let : redeclartionis not allowed and re initialization is allowed
+
+let toolName = "Pw"
+//cannot redeclare block-scope varibale 'toolname'
+
+//let toolName = "sl"  >>  get error
+toolName = "sl"
+console.log(toolName); //sl
+
+
+//const    redeclarion and reintialization not allowed
+
+const vendorName = "ms"
+// const vendorName = "hp"   >>> error  can not redeclare block scope varoable
+ vendorName = "ibm"   //  we dont see/get any error at compilation 
+ // but runtime we get interpriter error and the error is >>> Typeerror : assigment to constant varible 
+
+
+ console.log("---------------------------")
+ /*
+ Var : Global + functional
+ Let/const : globale + block
+
+ */
+var fname1 = "chinna";
+let email1 = "fuck@gamil.com";
+const location = "US";
+
+console.log(fname1,email1, location);
+
