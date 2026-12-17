@@ -1,0 +1,167 @@
+==========================================
+Assignments On Variables
+============================
+Submission Guidelines
+Write code for all questions.
+Execute each program in VS Code or Node.js.
+Write the expected output before executing the program.
+Explain the reason behind every output.
+Submit your assignment with JavaScript code and explanations.
+
+Part 1: Predict the Output
+For each program:
+- Predict the output.
+- Identify whether an error occurs.
+- Explain the reason for the output.
+
+Q1.
+var a = 10;
+var a = 20;
+console.log(a);     //  20
+
+Q2.
+let a = 10;
+a = 20;
+console.log(a);  //20
+
+
+Q3.
+const a = 10;
+a = 20;
+console.log(a);  //10  error
+
+Q4.
+console.log(a);  // undefined
+var a = 100;  
+
+
+Q5.
+console.log(a);  // error
+let a = 100;
+
+
+Q6.
+var x = 10;
+if (true) {
+    var x = 20;
+}
+console.log(x);  //20
+
+
+Q7.
+let x = 10;
+
+if (true) {
+    let x = 20;
+    console.log(x);  //20
+}
+console.log(x);  //10
+
+
+Q8.
+const user = {
+    name: "Priyanka"
+};
+
+user.name = "Neha";
+console.log(user.name);  // Priyanka
+
+
+Part 2: Understand Variable Scope
+
+Q9. Identify the scope of each variable.
+var a = 10;
+let b = 20;
+const c = 30;
+
+function display() {
+    var d = 40;
+    let e = 50;
+    const f = 60;
+}
+display();
+Identify which variables are:
+- Global scope variables.
+- Function scope variables.
+- Block scope variables.
+
+Q10.
+let a = 100;
+function test() {
+    let a = 200;
+    console.log(a);
+}
+test();
+console.log(a);
+Explain variable shadowing.
+
+Q11.
+function demo() {
+    if (true) {
+        var a = 10;
+        let b = 20;
+        const c = 30;
+    }
+
+    console.log(a);
+    console.log(b);
+    console.log(c);
+}
+demo();
+Identify which statements execute successfully and which produce errors.
+
+Q12.
+var x = 10;
+function outer() {
+    var y = 20;
+    function inner() {
+        var z = 30;
+        console.log(x);
+        console.log(y);
+        console.log(z);
+    }
+
+    inner();
+}
+
+outer();
+
+Part 3: Find the Error
+
+Q13.Identify and correct the error.
+
+javascript
+let a = 10;
+let a = 20;
+
+console.log(a);
+
+
+Q14. Identify and correct the error.
+
+javascript
+const name;
+name = "Priyanka";
+
+console.log(name);
+
+
+Q15. Identify and correct the error.
+
+javascript
+{
+    const age = 30;
+}
+
+console.log(age);
+
+
+Q16.Identify and correct the error.
+var x = 10;
+
+function test() {
+    let x = 20;
+    var x = 30;
+}
+
+test();
