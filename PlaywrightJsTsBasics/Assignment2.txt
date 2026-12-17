@@ -28,7 +28,7 @@ console.log(a);  //20
 Q3.
 const a = 10;
 a = 20;
-console.log(a);  //10  error
+console.log(a);  //Assignment to constant variable.
 
 Q4.
 console.log(a);  // undefined
@@ -36,7 +36,7 @@ var a = 100;
 
 
 Q5.
-console.log(a);  // error
+console.log(a);  // Cannot access 'a' before initialization
 let a = 100;
 
 
@@ -64,7 +64,9 @@ const user = {
 };
 
 user.name = "Neha";
-console.log(user.name);  // Priyanka
+console.log(user.name);  // Neha
+
+
 
 
 Part 2: Understand Variable Scope
@@ -85,6 +87,7 @@ Identify which variables are:
 - Function scope variables.
 - Block scope variables.
 
+
 Q10.
 let a = 100;
 function test() {
@@ -94,6 +97,7 @@ function test() {
 test();
 console.log(a);
 Explain variable shadowing.
+
 
 Q11.
 function demo() {
@@ -109,6 +113,7 @@ function demo() {
 }
 demo();
 Identify which statements execute successfully and which produce errors.
+
 
 Q12.
 var x = 10;
@@ -128,6 +133,8 @@ outer();
 
 Part 3: Find the Error
 
+
+
 Q13.Identify and correct the error.
 
 javascript
@@ -135,6 +142,8 @@ let a = 10;
 let a = 20;
 
 console.log(a);
+
+
 
 
 Q14. Identify and correct the error.
@@ -146,6 +155,8 @@ name = "Priyanka";
 console.log(name);
 
 
+
+
 Q15. Identify and correct the error.
 
 javascript
@@ -154,6 +165,7 @@ javascript
 }
 
 console.log(age);
+
 
 
 Q16.Identify and correct the error.
