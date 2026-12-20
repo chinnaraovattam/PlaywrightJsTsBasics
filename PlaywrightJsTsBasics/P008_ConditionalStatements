@@ -1,0 +1,10 @@
+/*
+Simple if statement used for validating single true condition
+*/
+
+let cYaer = 2026;
+
+if(cYaer===2026)
+{
+    console.log("Current Yaer Match")
+}
